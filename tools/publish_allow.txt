@@ -1,0 +1,6 @@
+# Values the safety scan may ignore. One per line: <value>  # <reason (required)>
+53ca6127-db72-4b80-b1b0-d745d6d5456d  # Azure built-in role definition ID (Azure AI User); identical in every tenant
+eed3b665-ab3a-47b6-8f48-c9382fb1dad6  # Azure built-in role definition ID; identical in every tenant
+c24cf47c-5077-412d-a19c-45202126392c  # Azure built-in role ID (Container Apps SandboxGroup Data Owner), cited from Microsoft Learn
+3b87d91f-c274-489f-a8d9-995e4a1e2f0c  # folder name inside Microsoft's public ignite26-LAB664 repo (cited file path)
+lab667.blob.core.windows.net  # public image host referenced by Microsoft's public ignite26-LAB667 repo

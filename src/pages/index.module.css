@@ -1,0 +1,230 @@
+.hero {
+  background: linear-gradient(135deg, #071d49 0%, #0b3d91 45%, #0a6e8a 100%);
+  color: #fff;
+  padding: 4.5rem 0 4rem;
+  overflow: hidden;
+}
+.heroInner {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #7fe7ff;
+  margin-bottom: 0.75rem;
+}
+.heroTitle {
+  font-size: 2.9rem;
+  line-height: 1.12;
+  color: #fff;
+  margin-bottom: 1.2rem;
+}
+.heroSubtitle {
+  font-size: 1.15rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 36rem;
+}
+.heroButtons {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin: 1.8rem 0 1.6rem;
+}
+.ghostButton {
+  background: transparent;
+  color: #fff;
+  border: 2px solid rgba(255, 255, 255, 0.7);
+}
+.ghostButton:hover {
+  color: #071d49;
+  background: #fff;
+}
+.heroStats {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  color: rgba(255, 255, 255, 0.85);
+}
+.heroStats strong {
+  display: block;
+  font-size: 1.6rem;
+  color: #fff;
+}
+.heroImage {
+  width: 100%;
+  border-radius: 18px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+}
+
+.sectionTitle {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+.sectionLead {
+  text-align: center;
+  color: var(--ifm-color-emphasis-700);
+  margin-bottom: 2.2rem;
+}
+
+.workshops {
+  padding: 4rem 0 3rem;
+}
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.4rem;
+}
+@media (max-width: 1280px) {
+  .cardGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 700px) {
+  .cardGrid {
+    grid-template-columns: 1fr;
+  }
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--ifm-card-background-color, var(--ifm-background-surface-color));
+  border: 1px solid var(--ifm-color-emphasis-200);
+  color: inherit;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.card:hover {
+  text-decoration: none;
+  color: inherit;
+  transform: translateY(-4px);
+  box-shadow: 0 16px 36px rgba(7, 29, 73, 0.18);
+}
+.cardImage {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+}
+.cardBody {
+  padding: 1.1rem 1.25rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+.cardMeta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--ifm-color-emphasis-600);
+  margin-bottom: 0.4rem;
+}
+.cardTitle {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.cardBlurb {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  flex: 1;
+}
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  list-style: none;
+  padding: 0;
+  margin: 0.4rem 0 0.9rem;
+}
+.tags li {
+  font-size: 0.75rem;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  background: var(--ifm-color-primary-lightest);
+  color: #062a5c;
+  margin: 0;
+}
+.status {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ifm-color-primary);
+}
+
+.pillars {
+  padding: 3.5rem 0;
+  background: var(--ifm-color-emphasis-100);
+}
+.pillarGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.4rem;
+  margin-top: 2rem;
+}
+.pillar {
+  padding: 1.3rem;
+  border-radius: 14px;
+  background: var(--ifm-background-color);
+  border-top: 4px solid var(--ifm-color-primary);
+}
+.pillar h3 {
+  font-size: 1.1rem;
+}
+
+.labs {
+  padding: 4rem 0;
+}
+.labsInner {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 2.5rem;
+  align-items: center;
+}
+.labsImage {
+  width: 100%;
+  border-radius: 16px;
+}
+
+.how {
+  padding: 3rem 0 4.5rem;
+  background: var(--ifm-color-emphasis-100);
+}
+.howGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.howStep {
+  text-align: center;
+  padding: 1rem;
+}
+.howNum {
+  display: inline-flex;
+  width: 2.6rem;
+  height: 2.6rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+}
+
+@media (max-width: 996px) {
+  .heroInner,
+  .labsInner {
+    grid-template-columns: 1fr;
+  }
+  .heroTitle {
+    font-size: 2.2rem;
+  }
+}
